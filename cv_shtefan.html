@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shtefan Purzhash - Senior Software Engineer CV. 7+ years of web development experience in JavaScript, TypeScript, React.js, Node.js, and more.">
+    <meta name="author" content="Shtefan Purzhash">
+    <meta name="theme-color" content="#ffffff">
+    <title>Shtefan Purzhash - Senior Software Engineer CV</title>
+    <style>
+        html, body, h1, h2, h3, p, ul, li, div, section, article, header, main {
+            margin: 0;
+            padding: 0;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        :root {
+            --color-text-primary: #000;
+            --color-text-link: #0066cc;
+            --color-text-link-hover: #0052a3;
+            --color-border: #000;
+            --color-bg: #fff;
+            --color-focus: #0066cc;
+            --space-xs: 2px;
+            --space-sm: 4px;
+            --space-md: 8px;
+            --space-lg: 12px;
+            --space-xl: 20px;
+            --space-2xl: 40px;
+            --space-3xl: 60px;
+            --font-size-sm: 0.95rem;
+            --font-size-base: 1rem;
+            --font-size-md: 1.125rem;
+            --font-size-lg: 2.25rem;
+            --line-height-tight: 1.5;
+            --line-height-normal: 1.6;
+            --letter-spacing-normal: 0.5px;
+            --content-max-width: 850px;
+            --content-padding-desktop: 60px;
+            --content-padding-mobile: 20px;
+            --font-family-primary: 'Times New Roman', Times, Georgia, serif;
+        }
+
+        html {
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-family-primary);
+            line-height: var(--line-height-normal);
+            color: var(--color-text-primary);
+            background-color: var(--color-bg);
+            max-width: var(--content-max-width);
+            margin: 0 auto;
+            padding: var(--space-2xl) var(--space-3xl);
+        }
+
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            padding: var(--space-md);
+            background-color: var(--color-text-link);
+            color: var(--color-bg);
+            text-decoration: none;
+            border-radius: 0 0 var(--space-sm) 0;
+            font-weight: bold;
+            z-index: 100;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        a:focus-visible,
+        button:focus-visible {
+            outline: 2px solid var(--color-focus);
+            outline-offset: var(--space-xs);
+            border-radius: var(--space-xs);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: var(--space-xl);
+        }
+
+        .header__title {
+            font-size: var(--font-size-lg);
+            font-weight: bold;
+            margin-bottom: var(--space-md);
+            letter-spacing: var(--letter-spacing-normal);
+        }
+
+        .header__subtitle {
+            font-size: var(--font-size-md);
+            margin-bottom: var(--space-lg);
+        }
+
+        .header__contacts {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: var(--space-md);
+            font-size: var(--font-size-sm);
+        }
+
+        .header__contact-link {
+            color: var(--color-text-link);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .header__contact-link:hover {
+            color: var(--color-text-link-hover);
+            text-decoration: underline;
+        }
+
+        .header__contact-text {
+            color: var(--color-text-primary);
+        }
+
+        .header__separator {
+            margin: 0 var(--space-sm);
+            user-select: none;
+        }
+
+        .section {
+            margin-bottom: var(--space-xl);
+        }
+
+        .section__title {
+            font-size: var(--font-size-base);
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: var(--letter-spacing-normal);
+            border-bottom: 2px solid var(--color-border);
+            padding-bottom: var(--space-sm);
+            margin-bottom: var(--space-lg);
+        }
+
+        .section__content {
+            line-height: var(--line-height-tight);
+        }
+
+        .summary {
+            text-align: justify;
+        }
+
+        .summary__paragraph {
+            margin-bottom: var(--space-lg);
+            font-size: var(--font-size-sm);
+        }
+
+        .summary__list {
+            list-style: none;
+            margin-bottom: var(--space-lg);
+        }
+
+        .summary__list-item {
+            margin-bottom: var(--space-md);
+            font-size: var(--font-size-sm);
+        }
+
+        .summary__list-item::before {
+            content: "• ";
+            font-weight: bold;
+        }
+
+        .summary__item-title {
+            font-weight: bold;
+        }
+
+        .experience__item {
+            margin-bottom: 18px;
+        }
+
+        .experience__header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: var(--space-xs);
+            gap: var(--space-md);
+        }
+
+        .experience__position {
+            font-weight: bold;
+            font-size: var(--font-size-sm);
+        }
+
+        .experience__period {
+            font-size: var(--font-size-sm);
+            white-space: nowrap;
+        }
+
+        .experience__company {
+            font-size: var(--font-size-sm);
+            margin-bottom: var(--space-md);
+        }
+
+        .experience__location {
+            font-size: var(--font-size-sm);
+            margin-left: auto;
+        }
+
+        .experience__description {
+            list-style: none;
+        }
+
+        .experience__description-item {
+            margin-bottom: var(--space-md);
+            font-size: var(--font-size-sm);
+            text-align: justify;
+        }
+
+        .experience__description-item::before {
+            content: "• ";
+        }
+
+        .experience__description-title {
+            font-weight: bold;
+        }
+
+        .education__item {
+            margin-bottom: var(--space-lg);
+        }
+
+        .education__header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: var(--space-xs);
+            gap: var(--space-md);
+        }
+
+        .education__degree {
+            font-weight: bold;
+            font-size: var(--font-size-sm);
+        }
+
+        .education__period {
+            font-size: var(--font-size-sm);
+            white-space: nowrap;
+        }
+
+        .education__institution {
+            font-size: var(--font-size-sm);
+        }
+
+        .education__location {
+            font-size: var(--font-size-sm);
+            margin-left: auto;
+        }
+
+        .education__content {
+            margin-top: var(--space-lg);
+        }
+
+        .education__description {
+            margin-bottom: var(--space-lg);
+            font-size: var(--font-size-sm);
+            text-align: justify;
+        }
+
+        .education__list {
+            list-style: none;
+            margin: var(--space-md) 0;
+        }
+
+        .education__list-item {
+            margin-bottom: var(--space-sm);
+            font-size: var(--font-size-sm);
+        }
+
+        .education__list-item::before {
+            content: "• ";
+            font-weight: bold;
+        }
+
+        .education__list-title {
+            font-weight: bold;
+        }
+
+        .certifications__item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: var(--space-md);
+            font-size: var(--font-size-sm);
+            gap: var(--space-md);
+        }
+
+        .certifications__name {
+            font-weight: bold;
+        }
+
+        .certifications__link {
+            color: var(--color-text-link);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.2s ease;
+        }
+
+        .certifications__link:hover {
+            color: var(--color-text-link-hover);
+            text-decoration: underline;
+        }
+
+        .certifications__period {
+            white-space: nowrap;
+        }
+
+        .certifications__content {
+            flex: 1;
+        }
+
+        .skills__item {
+            font-size: var(--font-size-sm);
+            margin-bottom: var(--space-md);
+        }
+
+        .skills__label {
+            font-weight: bold;
+            display: inline-block;
+            min-width: 90px;
+        }
+
+        @media print {
+            @page {
+                margin: 1cm;
+                size: A4;
+            }
+
+            body {
+                padding: var(--space-xl);
+                max-width: 100%;
+            }
+
+            .skip-link {
+                display: none;
+            }
+
+            .header__contact-link,
+            .certifications__link {
+                color: var(--color-text-link);
+            }
+
+            .experience__item,
+            .education__item,
+            .certifications__item {
+                page-break-inside: avoid;
+                break-inside: avoid;
+            }
+
+            a[href^="http"]:not(.header__contact-link)::after {
+                content: " (" attr(href) ")";
+                font-size: 0.8em;
+                color: #666;
+            }
+        }
+
+        @media screen and (max-width: 768px) {
+            :root {
+                font-size: 15px;
+            }
+
+            body {
+                padding: var(--space-xl) var(--space-content-padding-mobile);
+            }
+
+            .header__title {
+                font-size: 1.75rem;
+            }
+
+            .experience__header,
+            .education__header,
+            .certifications__item {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .experience__location,
+            .education__location {
+                margin-left: 0;
+            }
+
+            .certifications__period {
+                margin-top: var(--space-xs);
+            }
+        }
+
+        @media screen and (max-width: 480px) {
+            :root {
+                font-size: 14px;
+            }
+
+            body {
+                padding: var(--space-xl) 16px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
+    </style>
+</head>
+<body itemscope itemtype="https://schema.org/Person">
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header" role="banner">
+        <h1 class="header__title" itemprop="name">Shtefan Purzhash</h1>
+        <p class="header__subtitle" itemprop="jobTitle">Senior Software Engineer</p>
+        <div class="header__contacts">
+            <a href="tel:+380934523964" class="header__contact-link" itemprop="telephone">+380 93 452 3964</a>
+            <span class="header__separator" aria-hidden="true">◇</span>
+            <a href="mailto:devolper7@gmail.com" class="header__contact-link" itemprop="email">devolper7@gmail.com</a>
+            <span class="header__separator" aria-hidden="true">◇</span>
+            <span class="header__contact-text" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                <span itemprop="addressLocality">Košice</span>, <span itemprop="addressCountry">Slovakia</span>
+            </span>
+            <span class="header__separator" aria-hidden="true">◇</span>
+            <a href="https://www.linkedin.com/in/shtefan-purzhash" class="header__contact-link" target="_blank" rel="noopener noreferrer" itemprop="url">LinkedIn</a>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="section" aria-labelledby="summary-heading">
+            <h2 id="summary-heading" class="section__title">Professional Summaries</h2>
+            <div class="section__content summary">
+                <p class="summary__paragraph" itemprop="description">
+                    As a seasoned Software Engineer with over 7 years of web development experience, I specialize in JavaScript, TypeScript, React.js, React Native, Angular.js, Redux and MobX, Node.js, MongoDB, Rust, GoLang, Python, gRPC, OpenAI API. My extensive knowledge of AWS and Azure has enabled me to help founders successfully launch and maintain products under high user load.
+                </p>
+                <ul class="summary__list">
+                    <li class="summary__list-item">
+                        <span class="summary__item-title">Agile Development:</span> Utilize cutting-edge methodologies to deliver high-quality solutions swiftly.
+                    </li>
+                    <li class="summary__list-item">
+                        <span class="summary__item-title">Attention to Detail:</span> Ensure every project meets the highest standards, from precise design to flawless functionality.
+                    </li>
+                    <li class="summary__list-item">
+                        <span class="summary__item-title">Seamless Communication:</span> Foster effective collaboration among team members and stakeholders through transparent communication.
+                    </li>
+                    <li class="summary__list-item">
+                        <span class="summary__item-title">Solution-Oriented:</span> Committed to excellence, consistently exceeding expectations and delivering outstanding results.
+                    </li>
+                </ul>
+                <p class="summary__paragraph">
+                    By choosing to work with me, you're opting for top-tier expertise, professionalism, and a relentless pursuit of excellence. I'm eager to contribute to your team and exceed your expectations. Let's create something exceptional together!
+                </p>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="experience-heading">
+            <h2 id="experience-heading" class="section__title">Experience</h2>
+            <div class="section__content">
+                <article class="experience__item" itemprop="worksFor" itemscope itemtype="https://schema.org/Organization">
+                    <div class="experience__header">
+                        <h3 class="experience__position" itemprop="jobTitle">Senior Software Engineer</h3>
+                        <span class="experience__period"><time datetime="2022-12">Dec '22</time> — <time datetime="2025-10">Present</time></span>
+                    </div>
+                    <div class="experience__header">
+                        <p class="experience__company" itemprop="name">GlobalLogic</p>
+                        <p class="experience__location">Lviv</p>
+                    </div>
+                    <ul class="experience__description">
+                        <li class="experience__description-item">
+                            <span class="experience__description-title">UI Lead:</span> Directed the design and development of user interfaces, ensuring a cohesive and high-quality user experience across all AI-integrated products. Focused on scalable component architecture and seamless frontend integration with backend services.
+                        </li>
+                        <li class="experience__description-item">
+                            <span class="experience__description-title">Technical Estimation:</span> Provided accurate technical estimations for design implementations, considering API design, system load, and scalability. Collaborated on gRPC-based service definitions to ensure efficient client-server communication.
+                        </li>
+                        <li class="experience__description-item">
+                            <span class="experience__description-title">Task Management:</span> Created and assigned development tasks, ensuring clarity and alignment with project goals and timelines. Defined technical priorities and oversaw implementation standards across frontend and backend teams.
+                        </li>
+                        <li class="experience__description-item">
+                            <span class="experience__description-title">Communication Bridge:</span> Acted as a liaison between the Design and Development teams, facilitating clear communication and collaboration to ensure design integrity and technical feasibility, while translating product requirements into scalable technical solutions.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience__item">
+                    <div class="experience__header">
+                        <h3 class="experience__position">Senior Frontend Engineer</h3>
+                        <span class="experience__period"><time datetime="2022-01">Jan '22</time></span>
+                    </div>
+                    <div class="experience__header">
+                        <p class="experience__company">InterLogic</p>
+                        <p class="experience__location">Lviv, Ukraine</p>
+                    </div>
+                    <ul class="experience__description">
+                        <li class="experience__description-item">
+                            Senior Frontend Engineer for banking system including work with React.js, React Native and Node.js
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience__item">
+                    <div class="experience__header">
+                        <h3 class="experience__position">Frontend Engineer</h3>
+                        <span class="experience__period"><time datetime="2021-12">Dec '21</time></span>
+                    </div>
+                    <div class="experience__header">
+                        <p class="experience__company">Ciklum</p>
+                        <p class="experience__location">Kyiv, Ukraine</p>
+                    </div>
+                    <ul class="experience__description">
+                        <li class="experience__description-item">
+                            SAP - Gigya. Product support and development. Work with Go and Python.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience__item">
+                    <div class="experience__header">
+                        <h3 class="experience__position">Frontend Engineer</h3>
+                        <span class="experience__period"><time datetime="2021-04">Apr '21</time></span>
+                    </div>
+                    <div class="experience__header">
+                        <p class="experience__company">N-iX</p>
+                        <p class="experience__location">Kyiv, Ukraine</p>
+                    </div>
+                    <ul class="experience__description">
+                        <li class="experience__description-item">
+                            Working on a project to collect and analyze user experience
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience__item">
+                    <div class="experience__header">
+                        <h3 class="experience__position">Front End Engineer</h3>
+                        <span class="experience__period"><time datetime="2019-04">Apr '19</time> — <time datetime="2021-05">May '21</time></span>
+                    </div>
+                    <div class="experience__header">
+                        <p class="experience__company">Devensis</p>
+                        <p class="experience__location">Uzhhorod, Ukraine</p>
+                    </div>
+                    <ul class="experience__description">
+                        <li class="experience__description-item">
+                            Developing a startup aggregating sports events with features like live results and streaming using React and React Native
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="experience__item">
+                    <div class="experience__header">
+                        <h3 class="experience__position">FrontEnd Developer</h3>
+                        <span class="experience__period"><time datetime="2018-09">Sep '18</time> — <time datetime="2019-04">Apr '19</time></span>
+                    </div>
+                    <div class="experience__header">
+                        <p class="experience__company">Freelance</p>
+                        <p class="experience__location">Uzhhorod, Ukraine</p>
+                    </div>
+                    <ul class="experience__description">
+                        <li class="experience__description-item">
+                            At the start of my career, I participated in numerous projects, including cryptocurrencies, social media, and e-commerce platforms.
+                        </li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="education-heading">
+            <h2 id="education-heading" class="section__title">Education</h2>
+            <div class="section__content">
+                <article class="education__item" itemprop="alumniOf" itemscope itemtype="https://schema.org/EducationalOrganization">
+                    <div class="education__header">
+                        <h3 class="education__degree">Bachelor's degree, Computer Software Engineering</h3>
+                        <span class="education__period"><time datetime="2016">2016</time> — <time datetime="2020">2020</time></span>
+                    </div>
+                    <div class="education__header">
+                        <p class="education__institution" itemprop="name">Uzhhorod National University</p>
+                        <p class="education__location" itemprop="address">Uzhhorod, Ukraine</p>
+                    </div>
+                    
+                    <div class="education__content">
+                        <p class="education__description">
+                            During my studies, I built a strong theoretical foundation and practical skills in software development. My coursework focused on:
+                        </p>
+                        <ul class="education__list">
+                            <li class="education__list-item">
+                                <span class="education__list-title">Algorithms and Data Structures:</span> Developing efficient algorithms and optimizing computational processes.
+                            </li>
+                            <li class="education__list-item">
+                                <span class="education__list-title">Object-Oriented Programming and Application Development:</span> Designing and building software systems using modern programming languages.
+                            </li>
+                            <li class="education__list-item">
+                                <span class="education__list-title">Software Engineering and Testing:</span> Ensuring software quality through standard testing processes and thorough documentation.
+                            </li>
+                            <li class="education__list-item">
+                                <span class="education__list-title">Web Technologies:</span> Learning the fundamentals of web application development (including HTML, CSS, and JavaScript) to stay current with modern IT trends.
+                            </li>
+                        </ul>
+
+                        <p class="education__description">
+                            In addition to my academic studies, I actively participated in extracurricular projects and events, such as:
+                        </p>
+                        <ul class="education__list">
+                            <li class="education__list-item">
+                                <span class="education__list-title">Hackathons and Programming Competitions:</span> These experiences sharpened my creative thinking and team collaboration skills.
+                            </li>
+                            <li class="education__list-item">
+                                <span class="education__list-title">Student IT Groups:</span> Working on collaborative projects and participating in discussions deepened my practical knowledge and facilitated valuable experience sharing.
+                            </li>
+                            <li class="education__list-item">
+                                <span class="education__list-title">Local University Startup Event:</span> I participated in a startup event and secured 2nd place with a Charity Social Media mobile app.
+                            </li>
+                            <li class="education__list-item">
+                                <span class="education__list-title">Contributions to Open Source Projects:</span> This allowed me to gain real-world experience with modern technologies and platforms.
+                            </li>
+                        </ul>
+
+                        <p class="education__description">
+                            The experience I gained helped me develop critical thinking, teamwork, and the ability to solve complex technical challenges—qualities that are essential for my continued professional growth in the IT field.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="certifications-heading">
+            <h2 id="certifications-heading" class="section__title">Certifications</h2>
+            <div class="section__content">
+                <div class="certifications__item">
+                    <div class="certifications__content">
+                        <span class="certifications__name">FE BOOT CAMP</span>, Astound Digital
+                    </div>
+                </div>
+                <div class="certifications__item">
+                    <div class="certifications__content">
+                        <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=D62CFA8C5E2E4F2F0A5934A95F00E03F91C4F8E7C93D4A3D0D5B7E88E3C7D5D0" 
+                           class="certifications__link" 
+                           target="_blank" 
+                           rel="noopener noreferrer">Oracle Certified Foundations Associate</a>, Oracle University
+                    </div>
+                    <span class="certifications__period"><time datetime="2025-02">Feb '25</time></span>
+                </div>
+                <div class="certifications__item">
+                    <div class="certifications__content">
+                        <a href="https://certs.duolingo.com/example-cert" 
+                           class="certifications__link" 
+                           target="_blank" 
+                           rel="noopener noreferrer">Duolingo English Test</a>, Duolingo
+                    </div>
+                    <span class="certifications__period"><time datetime="2024-12">Dec '24</time></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" aria-labelledby="skills-heading">
+            <h2 id="skills-heading" class="section__title">Skills</h2>
+            <div class="section__content">
+                <p class="skills__item">
+                    <span class="skills__label">Top Skills</span> 
+                    <span itemprop="knowsAbout">Software Design</span>, 
+                    <span itemprop="knowsAbout">Software Development</span>, 
+                    <span itemprop="knowsAbout">Front End</span>
+                </p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
